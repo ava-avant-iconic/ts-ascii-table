@@ -1,0 +1,40 @@
+{
+  "name": "ts-ascii-table",
+  "version": "1.0.0",
+  "description": "Zero-dependency ASCII table renderer for Node.js CLI apps. Auto-width columns, alignment, borders, color support, and streaming rows.",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "test": "jest --coverage"
+  },
+  "keywords": [
+    "ascii",
+    "table",
+    "cli",
+    "terminal",
+    "console",
+    "format",
+    "renderer"
+  ],
+  "author": "AVA-ANT-ICONIC",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ava-avant-iconic/ts-ascii-table.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ava-avant-iconic/ts-ascii-table/issues"
+  },
+  "homepage": "https://github.com/ava-avant-iconic/ts-ascii-table#readme",
+  "devDependencies": {
+    "@types/jest": "^29.5.12",
+    "jest": "^29.7.0",
+    "ts-jest": "^29.1.2",
+    "typescript": "^5.4.5"
+  }
+}
